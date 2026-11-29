@@ -333,3 +333,6 @@ BepInEx/config/KK_MotionRecorder/GroupPresets.xml
 - 변환 취소 또는 실패 시 Take를 보존합니다. 표현 가능한 시간 및 위치 정밀도의 한계를 넘어서는 데이터는 변환을 거절할 수 있습니다.
 - 정확한 메모리 절감률이나 처리 속도 향상률은 측정되지 않았습니다. 개발 자료에는 컴파일 및 관리형 테스트 대역을 이용한 검사 결과가 기록되어 있지만 실제 Unity/Studio 실행 테스트를 대체하지 않습니다. Motion Recorder 제거 후 씬 로드/재생, 대규모 실사용 시험 및 모든 환경의 호환성 검증은 완료되지 않았습니다.
 
+## 15. 제작 알림
+- ShalltyUtils 플러그인을 참조하여 개발되었습니다. https://github.com/ShalltyB/ShalltyUtils
+- 이 플러그인은 ChatGPT 6.1 Sol을 이용하여 개발되었습니다.
