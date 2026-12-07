@@ -1,9 +1,9 @@
 # KK Motion Recorder 배포 공지
 
 > [!IMPORTANT]
-> **KK Motion Recorder 1.0.9~1.1.0에서는 씬 제작을 멈춰 주세요.** 이 범위에는 모든 1.0.9.x 버전이 포함됩니다. 새 씬을 제작하거나 기존 씬 편집을 이어갈 때는 [KK Motion Recorder 1.1.1](https://github.com/Chip3323/KK_MotionRecorder/releases/tag/v1.1.1)을 사용해 주세요.
+> **KK Motion Recorder 1.0.9~1.1.0에서는 씬 제작을 멈춰 주세요.** 이 범위에는 모든 1.0.9.x 버전이 포함됩니다. 새 씬을 제작하거나 기존 씬 편집을 이어갈 때는 [KK Motion Recorder 최신 정식 릴리스](https://github.com/Chip3323/KK_MotionRecorder/releases/latest)을 사용해 주세요.
 
-공개 배포는 1.1.1 릴리스를 기준으로 합니다. 1.1.0에서 Dynamic Bone 녹화를 사용해 이미 만든 씬이 있다면 아래 변환기 안내를 확인해 주세요.
+공개 배포는 최신 정식 릴리스를 기준으로 합니다. 1.1.0에서 Dynamic Bone 녹화를 사용해 이미 만든 씬이 있다면 아래 변환기 안내를 확인해 주세요.
 
 ## KKMR Legacy Track Converter — FAQ
 
